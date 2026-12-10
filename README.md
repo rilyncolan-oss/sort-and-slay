@@ -36,7 +36,7 @@ Sort & Slay includes five sorting algorithms:
 
 Each algorithm uses a different approach to arrange values in ascending order. The visualizer helps demonstrate how their processes differ.
 
-To use the app online, visit the live app link located on the top of this README. To run it locally, follow the steps below. 
+**To use the app online, visit the live app link located on the top of this README.** To run it locally, follow the steps below. 
 
 ## 🚀 How to Run the Project
 
