@@ -1,6 +1,12 @@
 # 🎀 Sort & Slay
 ### Your Little Algorithm Playground
 
+**Demo Video:**
+
+**GitHub Respitory:**
+
+**Live App:** https://sort-and-slay-zcabacsvvnexmyqgxh3aeb.streamlit.app/
+
 Sort & Slay is an interactive sorting algorithm visualizer built with Python and Streamlit. It allows users to explore how different sorting algorithms organize numbers through animated visualizations.
 
 The goal of this project is to make learning algorithms more interactive, visual, and fun!
@@ -30,6 +36,8 @@ Sort & Slay includes five sorting algorithms:
 
 Each algorithm uses a different approach to arrange values in ascending order. The visualizer helps demonstrate how their processes differ.
 
+To use the app online, visit the live app link located on the top of this README. To run it locally, follow the steps below. 
+
 ## 🚀 How to Run the Project
 
 1. Make sure Python is installed.
@@ -46,8 +54,6 @@ py -m pip install -r requirements.txt
 ```bash
 py -m streamlit run app.py
 ```
-
-6. Open the local URL provided in the terminal to use Sort & Slay.
 
 ## 🎮 How to Use
 
