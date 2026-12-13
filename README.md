@@ -3,7 +3,7 @@
 
 **Demo Video:** https://app.screencastify.com/watch/XUPmgzLoxQo4B6tQ0oWS 
 
-**GitHub Respitory:**
+**GitHub Respitory:** https://github.com/rilyncolan-oss/sort-and-slay
 
 **Live App:** https://sort-and-slay-zcabacsvvnexmyqgxh3aeb.streamlit.app/
 
