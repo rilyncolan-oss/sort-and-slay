@@ -1,7 +1,7 @@
 # 🎀 Sort & Slay
 ### Your Little Algorithm Playground
 
-**Demo Video:**
+**Demo Video:** https://app.screencastify.com/watch/XUPmgzLoxQo4B6tQ0oWS 
 
 **GitHub Respitory:**
 
